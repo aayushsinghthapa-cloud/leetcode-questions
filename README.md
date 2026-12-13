@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0912-sort-an-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1657-determine-if-two-strings-are-close](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1657-determine-if-two-strings-are-close) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1968-array-with-elements-not-equal-to-average-of-neighbors) |
 | [2491-divide-players-into-teams-of-equal-skill](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/2491-divide-players-into-teams-of-equal-skill) |
 ## Counting
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1701-average-waiting-time](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1701-average-waiting-time) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1800-maximum-ascending-subarray-sum) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1929-concatenation-of-array](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1929-concatenation-of-array) |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1968-array-with-elements-not-equal-to-average-of-neighbors) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -504,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0056-merge-intervals) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Design
 |  |
 | ------- |
