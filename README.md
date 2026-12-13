@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0380-insert-delete-getrandom-o1) |
+| [0383-ransom-note](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0125-valid-palindrome) |
 | [0290-word-pattern](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0290-word-pattern) |
+| [0383-ransom-note](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0424-longest-repeating-character-replacement) |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0229-majority-element-ii) |
 | [0347-top-k-frequent-elements](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0347-top-k-frequent-elements) |
+| [0383-ransom-note](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0383-ransom-note) |
 | [0992-subarrays-with-k-different-integers](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1189-maximum-number-of-balloons](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1189-maximum-number-of-balloons) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1394-find-lucky-integer-in-an-array) |
