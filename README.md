@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1189-maximum-number-of-balloons) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1436-destination-city](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1436-destination-city) |
+| [1496-path-crossing](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1496-path-crossing) |
 | [1512-number-of-good-pairs](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1512-number-of-good-pairs) |
 | [1657-determine-if-two-strings-are-close](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1408-string-matching-in-an-array](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1408-string-matching-in-an-array) |
 | [1422-maximum-score-after-splitting-a-string](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1422-maximum-score-after-splitting-a-string) |
 | [1436-destination-city](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1436-destination-city) |
+| [1496-path-crossing](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1496-path-crossing) |
 | [1598-crawler-log-folder](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1598-crawler-log-folder) |
 | [1657-determine-if-two-strings-are-close](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1684-count-the-number-of-consistent-strings) |
