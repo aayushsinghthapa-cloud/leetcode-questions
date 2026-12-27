@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2678-number-of-senior-citizens](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/2678-number-of-senior-citizens) |
 | [3110-score-of-a-string](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/3110-score-of-a-string) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
+| [3894-traffic-signal-color](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2352-equal-row-and-column-pairs](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/2352-equal-row-and-column-pairs) |
+| [3894-traffic-signal-color](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/1512-number-of-good-pairs) |
 | [2965-find-missing-and-repeated-values](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/2965-find-missing-and-repeated-values) |
 | [3871-count-commas-in-range-ii](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/aayushsinghthapa-cloud/leetcode-questions/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
